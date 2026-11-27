@@ -8,7 +8,7 @@
 [![Plataforma](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-18181b?style=for-the-badge&logo=windows)](https://github.com/bancagamer-ao/BancaGamer/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/bancagamer-ao/BancaGamer/total?label=Downloads&color=34d399&style=for-the-badge)](https://github.com/bancagamer-ao/BancaGamer/releases)
 
-[⬇️ **Transferir Instalador Windows (v0.1.0)**](https://github.com/bancagamer-ao/BancaGamer/releases/latest)
+[⬇️ **Transferir Instalador Windows (v0.1.1)**](https://github.com/bancagamer-ao/BancaGamer/releases/latest)
 
 </div>
 
